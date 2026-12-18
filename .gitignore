@@ -1,0 +1,28 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local data / secrets (never commit)
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Build / dependency artefacts
+node_modules/
+__pycache__/
+*.pyc
+dist/
+
+# Downloaded documents generated while testing
+receipt*.html
+report-card*.html
+invoice*.html
+
+.venv/

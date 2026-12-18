@@ -1,0 +1,21 @@
+Smart DS Tutor — Real-World Software Lab
+Copyright (c) 2026 Muhammad Ahmar (BS Artificial Intelligence, University of Layyah)
+GitHub: https://github.com/itxAhmar
+
+This product is an educational Data Structures & Algorithms learning platform
+built with AI assistance (vibe coding), then reviewed and tested by the author.
+
+Simulation disclaimers:
+- Citizen Services & Registration is a synthetic educational simulation
+  inspired by government service portals. It is NOT official NADRA software,
+  does not access any government database or identity system, and its
+  verification results are simulated. Every record is demonstration data.
+- The Hospital Management System is a simulation and provides no medical
+  diagnosis or treatment recommendations.
+- Smart Traffic Management uses simulated traffic data; it is not live
+  government traffic information.
+- All seed records in every application (names, phone numbers, amounts,
+  dates) are synthetic demonstration data. No real private records are used.
+- The standalone browser edition stores demonstration data in the browser's
+  localStorage and its Teacher/Student login is a demonstration login with
+  no stored credentials.
